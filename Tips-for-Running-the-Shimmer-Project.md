@@ -7,15 +7,8 @@ After installing the latest version of Docker, change the General Setting as bel
 When starting the containers using **docker-compose up -d resourceserver** or **docker-compose up -d**, ensure the Docker is running.
 
 ## Registering with third-party APIs
+
 Currently, we only use [Fitbit](https://dev.fitbit.com/login) and HealthKit (Apple) services. Please ask lab members to get a set of client credentials (OAuth client ID and client secret). Once you obtain credentials for Fitbit API, set the corresponding values in the **resource-server.env** file.
-
-## Postman Collection
-
-Please register your postman account first. If you want to run the desktop version, please use Chrome.
-
-### 1. Setting up the postman environment
-
-Add a new environment by clicking the button at the top-right of the postman console. Then click the "Import" button, select "postman-environment.json" and import the JSON file.
 
 > 1  #OPENMHEALTH_SHIMMER_DATA_PROVIDER_REDIRECT_BASE_URL=http://localhost:8083
 
@@ -28,6 +21,15 @@ Add a new environment by clicking the button at the top-right of the postman con
 > 5  #OPENMHEALTH_SHIM_FITBIT_INTRADAY_DATA_AVAILABLE=false
 
 > 6  #OPENMHEALTH_SHIM_FITBIT_INTRADAY_DATA_GRANULARITY_IN_MINUTES=1
+
+## Postman Collection
+
+Please register your postman account first. If you want to run the desktop version, please use Chrome.
+
+### 1. Setting up the postman environment
+
+Add a new environment by clicking the button at the top-right of the postman console. Then click the "Import" button, select "postman-environment.json" and import the JSON file.
+
 
 ### 2. Importing the Postman collection
 
