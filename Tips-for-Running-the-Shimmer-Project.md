@@ -2,7 +2,7 @@
 
 After installing the latest version of Docker, change the General Setting as below:
 
-> Click the "setting" button, then select General and unchecked "Use Docker Compose V2".
+Click the "setting" button, then select General and unchecked "Use Docker Compose V2".
 
 When starting the containers using **docker-compose up -d resourceserver** or **docker-compose up -d**, ensure the Docker is running.
 
