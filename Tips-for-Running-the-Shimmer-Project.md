@@ -38,7 +38,7 @@ Import the collection by clicking the "Import" button. Then select "postman-coll
 ## Authorizing access to a third-party user account (option 2)
 1. Please select “**shimmer (development)**” and set shim-key to “**fitbit**”.
 2. Run the following URL: http://localhost:8083/authorize/fitbit?username=user1, with the **GET** request.
-3. Click “**Send**”; however, if an [error](https://github.com/openmhealth/shimmer/issues/120) shows as follows, please follow step 4. If no error exists, please jump to step x.
+3. Click “**Send**”; however, if an [error](https://github.com/openmhealth/shimmer/issues/120) shows as follows, please follow step 4. If no error exists, please jump to step 9.
    > "message": "org.springframework.web.util.NestedServletException: Request processing failed; nested exception is java.lang. RuntimeException: A configuration for shim 'fitbit' wasn't found."
 4. [Fitbit Issue](https://github.com/openmhealth/shimmer/issues/98)  
 
@@ -78,3 +78,4 @@ Import the collection by clicking the "Import" button. Then select "postman-coll
    > Please note we might need to update the Dockerfile (shim-server/shim-server-ui/docker/Dockerfile) in the shimmer project. We need to find and update the correct path for nginx.conf. For example, in the MacBook, the path is /usr/local/etc/nginx/nginx.conf
 
 
+9. Find the authorizationUrl value in the returned JSON response and redirect your user to this URL. Your user will land on the third-party website where they can login and authorize access to their third-party user account.
