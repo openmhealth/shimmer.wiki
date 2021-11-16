@@ -68,6 +68,10 @@ Import the collection by clicking the "Import" button. Then select "postman-coll
 
 7. Run **docker-compose -f docker-compose-build.yml build** in the terminal.
 
+   Error: failed to compute cache key: "/assets" not found: not found
+   
+   Solution: 
+
 
 8. Run **docker-compose -f docker-compose-build.yml up -d** in the terminal.
 
