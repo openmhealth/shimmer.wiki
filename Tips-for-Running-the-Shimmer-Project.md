@@ -66,3 +66,11 @@ Import the collection by clicking the "Import" button. Then select "postman-coll
    * Run **./gradlew build** in the terminal. 
 
 
+7. Run **docker-compose -f docker-compose-build.yml build** in the terminal.
+
+
+8. Run **docker-compose -f docker-compose-build.yml up -d** in the terminal.
+
+   > Please note we might need to update the Dockerfile (shim-server/shim-server-ui/docker/Dockerfile) in the shimmer project. We need to find and update the correct path for nginx.conf. For example, in the MacBook, the path is /usr/local/etc/nginx/nginx.conf
+
+
