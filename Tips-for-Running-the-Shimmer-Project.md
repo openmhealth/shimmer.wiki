@@ -88,7 +88,7 @@ Import the collection by clicking the "Import" button. Then select "postman-coll
       1. **sudo npm install -g yarn** (If the yarn package does not exist.)
       2. **yarn** (To check the current version of the yarn package.)
       3. **yarn global add bower**
-      4. **bower –version** 
+      4. **bower --version** 
       5. **bower install**
       6. In package.json file, change "grunt-google-cdn": "^0.4.3" to "grunt-google-cdn": "0.3.0". Also please check other details the in the package.json.
       7. **yarn add grunt-google-cdn@0.3.0**
