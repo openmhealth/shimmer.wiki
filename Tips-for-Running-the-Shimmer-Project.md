@@ -70,7 +70,32 @@ Import the collection by clicking the "Import" button. Then select "postman-coll
 
    Error: failed to compute cache key: "/assets" not found: not found
    
+   > [2/3] COPY assets /usr/local/Cellar/nginx/1.21.3/html:
+       ------
+       failed to compute cache key: "/assets" not found: not found
+       ERROR: Service 'console' failed to build : Build failed
+
+   
    Solution: 
+   
+   * We need to find and update the correct path for the html folder. For example, in the MacBook, reset the path to /usr/local/Cellar/nginx/1.21.3/html.
+
+   * Since the assets folder does not exist, we need to manually build an empty assets folder under shim-server/shim-server-ui/docker.
+
+   * Delete node_modules folder and package-lock.json file manually from the shimmer project.
+
+   * Open a new terminal from the folder shim-server-ui, then walk through the following steps:
+      1. **sudo npm install -g yarn** (If the yarn package does not exist.)
+      2. **yarn** (To check the current version of the yarn package.)
+      3. **yarn global add bower**
+      4. **bower –version** 
+      5. **bower install**
+      6. In package.json file, change "grunt-google-cdn": "^0.4.3" to "grunt-google-cdn": "0.3.0". Also please check other details the in the package.json.
+      7. **yarn add grunt-google-cdn@0.3.0**
+      8. **grunt build**
+      9. After step 8, the assets folder should be built, and it will contain images, scripts, styles, .etc. Then **rerun docker-compose -f docker-compose-build.yml build**.
+
+
 
 
 8. Run **docker-compose -f docker-compose-build.yml up -d** in the terminal.
